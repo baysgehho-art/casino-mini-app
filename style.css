@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.casino-container {
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    width: 95%;
+    text-align: center;
+    box-shadow: 0 0 50px rgba(0, 255, 255, 0.3);
+    border: 2px solid #ffd700;
+}
+
+.header h1 {
+    color: #ffd700;
+    font-size: 36px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+    letter-spacing: 2px;
+}
+
+.balance {
+    background: rgba(255, 215, 0, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #ffd700;
+}
+
+.balance span {
+    color: #ffd700;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.slot-machine {
+    background: #1a1a2e;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 3px solid #ffd700;
+    box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.reels {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.reel {
+    width: 70px;
+    height: 70px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    animation: none;
+}
+
+@keyframes spin {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-100px); }
+}
+
+.controls {
+    margin-bottom: 20px;
+}
+
+.bet-control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.bet-control label {
+    font-size: 18px;
+}
+
+.bet-control button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: #ffd700;
+    color: #1a1a2e;
+    font-size: 24px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.bet-control button:hover {
+    background: #ffed4a;
+}
+
+.bet-control span {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.spin-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 24px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #ffd700, #ffaa00);
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    color: #1a1a2e;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    transition: all 0.3s;
+}
+
+.spin-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.8);
+}
+
+.max-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    background: transparent;
+    border: 2px solid #ffd700;
+    color: #ffd700;
+    border-radius: 10px;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+.max-btn:hover {
+    background: rgba(255, 215, 0, 0.1);
+}
+
+.result {
+    font-size: 20px;
+    margin-bottom: 20px;
+    min-height: 30px;
+}
+
+.result.win {
+    color: #00ff00;
+    text-shadow: 0 0 20px rgba(0, 255, 0, 0.8);
+}
+
+.result.lose {
+    color: #ff4444;
+    text-shadow: 0 0 20px rgba(255, 68, 68, 0.8);
+}
+
+.history {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 10px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.history h3 {
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.history-item {
+    padding: 5px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 14px;
+}
